@@ -20,7 +20,7 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 * Update documentation for 6.0.0
 * Update migration guide for 6.0.0
 
-6.1.0 ideas
+## 6.1.0 ideas
 
 * Asynchronous history : currently, historical data is written in the same transaction as the runtime data. Benchmark profiling has shown that in many use cases, a significant amount of time is spent processing and persisting the historical data whilst the user has to wait for the transaction to finish. By making this asynchronous, a performance improvement is expected.
 * Undo functionality: allow to 'go back' in a process instance to a previous state via an API call.
