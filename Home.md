@@ -12,7 +12,7 @@ At a high level, the best steps for contributing are the same
 
 If your contribution is a change to code or the documentation, both of which are in Github repositories, you should [fork a repo](https://help.github.com/articles/fork-a-repo/) and submit your contribution as a [Pull Request](https://help.github.com/articles/creating-a-pull-request-from-a-fork/).
 
-If your contribution is describing a bug that should be fixed, create a new [issue in our Github repository](https://github.com/flowable/flowable-engine/issues).
+If your contribution is describing a bug that should be fixed, create a new [issue in our Github repository](https://github.com/flowable/flowable-engine/issues).  Please don't create issues for feature requests or enhancements without first getting support for them on the forums.  We are likely to close such issues to avoid cluttering things up with personal wishlists!
 
 ##User support
 Every Flowable expert started as a noob, and it's likely someone has helped you at some point along the way. No matter your skill level, you can give back by sharing what you know with other users on the forums. It'll give you a warm inner glow. We use the Discourse forum system, which means as you provide more helpful posts, your capabilities within the forums [increases](https://meta.discourse.org/t/what-do-user-trust-levels-do/4924/3).
