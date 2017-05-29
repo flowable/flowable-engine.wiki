@@ -28,10 +28,10 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * CMMN 1.1 Engine. The OMG CMMN standard (http://www.omg.org/spec/CMMN/1.1/) will be supported by a new Flowable Engine. Flowable users will have a choice to use BPMN or CMMN process definitions depending on their specific use cases. A CMMN 1.1 Modeler will be part of this CMMN addition. The task and admin application also need to be changed to add support for the new CMMN Engine.
 
+* Add support for DMN DRD (Decision Requirements Diagram). To extend the capabilities of the Flowable DMN Engine, support for DRDs will be added.
+
 * Move active state of a process instance to another state. Allow to move an active token in a process instance to another activity (backward or forward).
 
 ## 6.3.0 (t.b.d.)
-
-* Add support for DMN DRD (Decision Requirements Diagram). To extend the capabilities of the Flowable DMN Engine, support for DRD diagrams will be added.
 
 * Process instance migrations. Based on the feature to move the active state of a process instance to another state Flowable will add support for advanced process instance migrations.
