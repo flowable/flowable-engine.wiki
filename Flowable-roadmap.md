@@ -8,7 +8,7 @@ Just because a feature isn't listed here doesn't mean that a Pull Request will b
 
 ### How can I help?
 
-You can help by giving us your input on the items: use cases, edge case, and of course, code.  Before doing a Pull Request for a feature, it's always best to discuss it on the [Forums](http://forum.flowable.org/).  This makes sure we're ready for it and can provide any guidance.  Find out more on how you can  [contribute](https://github.com/flowable/flowable-engine/wiki/Contributing-to-Flowable).
+You can help by giving us your input on the items: use cases, edge case, and of course, code.  Before doing a Pull Request for a feature, it's always best to discuss it on the [Forums](http://forum.flowable.org).  This makes sure we're ready for it and can provide any guidance.  Find out more on how you can  [contribute](https://github.com/flowable/flowable-engine/wiki/Contributing-to-Flowable).
 
 ### How can I change the roadmap?
 
@@ -26,12 +26,14 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 ## 6.2.0 (t.b.d.)
 
-* CMMN 1.1 Engine. The OMG CMMN standard (http://www.omg.org/spec/CMMN/1.1/) will be supported by a new Flowable Engine. Flowable users will have a choice to use BPMN or CMMN process definitions depending on their specific use cases. A CMMN 1.1 Modeler will be part of this CMMN addition. The task and admin application also need to be changed to add support for the new CMMN Engine.
+* CMMN 1.1 Engine. The OMG CMMN standard (http://www.omg.org/spec/CMMN/1.1) will be supported by a new Flowable Engine. Flowable users will have a choice to use BPMN or CMMN process definitions depending on their specific use cases. A CMMN 1.1 Modeler will be part of this CMMN addition. The task and admin application also need to be changed to add support for the new CMMN Engine.
 
 * Add support for DMN DRD (Decision Requirements Diagram). To extend the capabilities of the Flowable DMN Engine, support for DRDs will be added.
 
 * Move active state of a process instance to another state. Allow to move an active token in a process instance to another activity (backward or forward).
 
 ## 6.3.0 (t.b.d.)
+
+* Dynamic sub process and task support. Add the ability to inject sub processes or tasks into a running process instance. This will change the process definition for one specific process instance and it will not be used for other process instances.
 
 * Process instance migrations. Based on the feature to move the active state of a process instance to another state Flowable will add support for advanced process instance migrations.
