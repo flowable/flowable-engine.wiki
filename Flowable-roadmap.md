@@ -16,7 +16,7 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 ## 6.1.0 (Mid June)
 
-* Asynchronous history : currently, historical data is written in the same transaction as the runtime data. Benchmark profiling has shown that in many use cases, a significant amount of time is spent processing and persisting the historical data whilst the user has to wait for the transaction to finish. By making this asynchronous, a performance improvement is expected and there are better options to use a NoSQL database or Elasticsearch to store historic data.
+* Asynchronous history: currently, historical data is written in the same transaction as the runtime data. Benchmark profiling has shown that, in many use cases, a significant amount of time is spent processing and persisting the historical data whilst the user has to wait for the transaction to finish. By making this asynchronous, a performance improvement is expected and there are better options to use a NoSQL database or Elasticsearch to store historic data.
 
 * New decision table editor based on Handsontable (https://handsontable.com/). This will improve the usability of the decision table editor and will make it easier to create more complex DMN rules.
 
@@ -30,7 +30,7 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * Add support for DMN DRD (Decision Requirements Diagram). To extend the capabilities of the Flowable DMN Engine, support for DRDs will be added.
 
-* Move active state of a process instance to another state. Allow to move an active token in a process instance to another activity (backward or forward).
+* Move active state of a process instance to another state. Allow moving an active token in a process instance to another activity (backward or forward).
 
 ## 6.3.0 (t.b.d.)
 
