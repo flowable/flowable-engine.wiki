@@ -14,17 +14,7 @@ You can help by giving us your input on the items: use cases, edge case, and of 
 
 Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why your ideas on priorities or features are right.  Talk to other community members through the forums - the more people that add their voices to what is good or cool to do, the better.  We want Flowable to be as widely used as possible.
 
-## 6.1.0 (Mid June)
-
-* Asynchronous history: currently, historical data is written in the same transaction as the runtime data. Benchmark profiling has shown that, in many use cases, a significant amount of time is spent processing and persisting the historical data whilst the user has to wait for the transaction to finish. By making this asynchronous, a performance improvement is expected and there are better options to use a NoSQL database or Elasticsearch to store historic data.
-
-* New decision table editor based on Handsontable (https://handsontable.com/). This will improve the usability of the decision table editor and will make it easier to create more complex DMN rules.
-
-* REST activity behaviour. A community contribution to add a REST client as a task type to the Flowable Engine. This enables users to easily do REST calls from a process instance and store the result in process variables.
-
-* DMN Engine audit persistence. Make it configurable to store rule execution audit data so it will be possible to get historic information of decision tables that have been executed and see why a specific output was produced.
-
-## 6.2.0 (t.b.d.)
+## 6.2.0 (September, October)
 
 * CMMN 1.1 Engine. The OMG CMMN standard (http://www.omg.org/spec/CMMN/1.1) will be supported by a new Flowable Engine. Flowable users will have a choice to use BPMN or CMMN process definitions depending on their specific use cases. A CMMN 1.1 Modeler will be part of this CMMN addition. The task and admin application also need to be changed to add support for the new CMMN Engine.
 
