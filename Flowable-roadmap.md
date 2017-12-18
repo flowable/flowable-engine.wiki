@@ -27,3 +27,5 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 * Dynamic sub process and task support. Add the ability to inject sub processes or tasks into a running process instance. This will change the process definition for one specific process instance and it will not be used for other process instances.
 
 * Process instance migrations. Based on the feature to move the active state of a process instance to another state Flowable will add support for advanced process instance migrations.
+
+* CMMN engine moves out of Experimental status.
