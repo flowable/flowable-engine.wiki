@@ -29,3 +29,12 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 * Process instance migrations. Based on the feature to move the active state of a process instance to another state Flowable will add support for advanced process instance migrations.
 
 * CMMN engine moves out of Experimental status.
+
+* Spring Boot enhancements.
+
+* JDK 9 Compatibility.
+
+## 6.4.0 (t.b.d.)
+
+* DMN-DRD support.
+
