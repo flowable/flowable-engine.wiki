@@ -22,6 +22,8 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * CMMN engine moves out of Experimental status.
 
+* Major performance improvements
+
 * Spring Boot enhancements.
 
 * JDK 9 Compatibility.
