@@ -12,17 +12,9 @@ You can help by giving us your input on the items: use cases, edge case, and of 
 
 ### How can I change the roadmap?
 
-Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why your ideas on priorities or features are right.  Talk to other community members through the forums - the more people that add their voices to what is good or cool to do, the better.  We want Flowable to be as widely used as possible.
+Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why your ideas on priorities or features are right.  Talk to other community members through the forums - the more people that add their voices to what is good or cool to do, the better.  We want Flowable to be as widely used as possible. Take a look at our [Release History](https://github.com/flowable/flowable-engine/releases) to see the type of changes that have happened in the past.
 
-## 6.2.0 (September, October)
-
-* CMMN 1.1 Engine. The OMG CMMN standard (http://www.omg.org/spec/CMMN/1.1) will be supported by a new Flowable Engine. Flowable users will have a choice to use BPMN or CMMN process definitions depending on their specific use cases. A CMMN 1.1 Modeler will be part of this CMMN addition. The task and admin application also need to be changed to add support for the new CMMN Engine.
-
-* Add support for DMN DRD (Decision Requirements Diagram). To extend the capabilities of the Flowable DMN Engine, support for DRDs will be added.
-
-* Move active state of a process instance to another state. Allow moving an active token in a process instance to another activity (backward or forward).
-
-## 6.3.0 (t.b.d.)
+## 6.3.0 (April)
 
 * Dynamic sub process and task support. Add the ability to inject sub processes or tasks into a running process instance. This will change the process definition for one specific process instance and it will not be used for other process instances.
 
@@ -37,4 +29,3 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 ## 6.4.0 (t.b.d.)
 
 * DMN-DRD support.
-
