@@ -14,7 +14,7 @@ You can help by giving us your input on the items: use cases, edge case, and of 
 
 Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why your ideas on priorities or features are right.  Talk to other community members through the forums - the more people that add their voices to what is good or cool to do, the better.  We want Flowable to be as widely used as possible. Take a look at our [Release History](https://github.com/flowable/flowable-engine/releases) to see the type of changes that have happened in the past.
 
-## 6.3.0 (April)
+## 6.3.0 (Recently released)
 
 * Dynamic sub process and task support. Add the ability to inject sub processes or tasks into a running process instance. This will change the process definition for one specific process instance and it will not be used for other process instances.
 
