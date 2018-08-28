@@ -28,6 +28,20 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * JDK 9 Compatibility.
 
-## 6.4.0 (t.b.d.)
 
-* DMN-DRD support.
+## 6.4.0 (Mid september)
+
+* First version of process instance migration
+
+* JUnit 5 and Jupiter refactoring
+
+* Proof of concept of running Flowable on MongoDB
+
+
+## 6.5.0 (t.b.d)
+
+* DMN DRD
+
+* Enhanced version of process instance migration
+
+* Full version of Flowable running on MongoDB
