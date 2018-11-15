@@ -14,22 +14,7 @@ You can help by giving us your input on the items: use cases, edge case, and of 
 
 Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why your ideas on priorities or features are right.  Talk to other community members through the forums - the more people that add their voices to what is good or cool to do, the better.  We want Flowable to be as widely used as possible. Take a look at our [Release History](https://github.com/flowable/flowable-engine/releases) to see the type of changes that have happened in the past.
 
-## 6.3.0 (Recently released)
-
-* Dynamic sub process and task support. Add the ability to inject sub processes or tasks into a running process instance. This will change the process definition for one specific process instance and it will not be used for other process instances.
-
-* Process instance migrations. Based on the feature to move the active state of a process instance to another state Flowable will add support for advanced process instance migrations.
-
-* CMMN engine moves out of Experimental status.
-
-* Major performance improvements
-
-* Spring Boot enhancements.
-
-* JDK 9 Compatibility.
-
-
-## 6.4.0 (Mid september)
+## 6.4.0 (Recently released)
 
 * First version of process instance migration
 
@@ -37,6 +22,15 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * Proof of concept of running Flowable on MongoDB
 
+## 6.4.1 (End of November / Beginning December)
+
+* Second version of process instance migration covering more advanced use cases
+
+* CMMN Engine improved coverage and other new features
+
+* Add support for DMN 1.2 XML files in the DMN engine
+
+* Added more support for handling default tenant and tenant specific process / case / decision definitions
 
 ## 6.5.0 (t.b.d)
 
@@ -44,4 +38,6 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * Enhanced version of process instance migration
 
-* Full version of Flowable running on MongoDB
+* Out-of-the-box support for message queues
+
+* Heatmaps to show the process path that is taken most often
