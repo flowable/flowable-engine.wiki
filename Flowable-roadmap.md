@@ -38,6 +38,10 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * Enhanced version of process instance migration
 
-* Out-of-the-box support for message queues
+* Out-of-the-box support for message queues (including correlation)
 
 * Heatmaps to show the process path that is taken most often
+
+* Stable version of MongoDB BPMN engine
+
+* Kubernetes support
