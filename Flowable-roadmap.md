@@ -14,7 +14,7 @@ You can help by giving us your input on the items: use cases, edge case, and of 
 
 Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why your ideas on priorities or features are right.  Talk to other community members through the forums - the more people that add their voices to what is good or cool to do, the better.  We want Flowable to be as widely used as possible. Take a look at our [Release History](https://github.com/flowable/flowable-engine/releases) to see the type of changes that have happened in the past.
 
-## 6.4.0 (Recently released)
+## 6.4.0 (Released October 2, 2018)
 
 * First version of process instance migration
 
@@ -22,7 +22,7 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * Proof of concept of running Flowable on MongoDB
 
-## 6.4.1 (End of November / Beginning December)
+## 6.4.1 (Released January 14, 2019)
 
 * Second version of process instance migration covering more advanced use cases
 
@@ -32,7 +32,7 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * Added more support for handling default tenant and tenant specific process / case / decision definitions
 
-## 6.5.0 (t.b.d)
+## 6.5.0 (Expected around April 2019)
 
 * DMN DRD
 
