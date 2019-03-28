@@ -32,9 +32,7 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * Added more support for handling default tenant and tenant specific process / case / decision definitions
 
-## 6.5.0 (Expected around April 2019)
-
-* DMN DRD
+## 6.5.0 (Expected April / May 2019)
 
 * Enhanced version of process instance migration
 
@@ -42,6 +40,8 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * Heatmaps to show the process path that is taken most often
 
-* Stable version of MongoDB BPMN engine
-
 * Kubernetes support
+
+## 6.6.0 (t.b.d)
+
+* DMN DRD
