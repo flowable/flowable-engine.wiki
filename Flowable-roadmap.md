@@ -32,7 +32,7 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * Added more support for handling default tenant and tenant specific process / case / decision definitions
 
-## 6.5.0 (Expected April / May 2019)
+## 6.5.0 (Expected May 2019)
 
 * Enhanced version of process instance migration
 
