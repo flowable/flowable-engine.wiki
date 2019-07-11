@@ -32,7 +32,19 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * Added more support for handling default tenant and tenant specific process / case / decision definitions
 
-## 6.5.0 (Expected August 2019)
+## 6.4.2 (Released July 11, 2019)
+
+* Support has been added for CockroachDB.
+
+* Extracted the event subscription logic from the BPMN engine into a service.
+
+* The manual sql scripts that can be found in the distro download are updated to include convenient scripts that will update and create the engines in one sql script.
+
+* Added support for BPMN escalation events.
+
+* Added support to listen to signal events in a CMMN case model.
+
+## 6.5.0 (t.b.d.)
 
 * Enhanced version of process instance migration
 
