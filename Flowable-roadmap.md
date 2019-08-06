@@ -38,21 +38,38 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * Extracted the event subscription logic from the BPMN engine into a service.
 
-* The manual sql scripts that can be found in the distro download are updated to include convenient scripts that will update and create the engines in one sql script.
+* The manual sql scripts that can be found in the distro download are updated to include convenience scripts that will update and create the engines in one sql script.
 
 * Added support for BPMN escalation events.
 
 * Added support to listen to signal events in a CMMN case model.
 
-## 6.5.0 (t.b.d.)
+## 6.5.0 (Planned for October, 2019)
 
-* Enhanced version of process instance migration
+### Batch Service
 
-* Out-of-the-box support for message queues (including correlation)
+* Can be used to drive a wide range of batch capabilities
 
-* Heatmaps to show the process path that is taken most often
+### Enhanced version of process instance migration
 
-* Kubernetes support
+* Batch migrations, using the batch service
+* Test run a migration plan to see the expected impact
+* Complex operations and BPMN structures are handled
+
+### History clean up
+
+* History purging service to remove old data
+* Remove based on age by default
+* Pluggable data selection for purge
+* No loss of data when used in conjunction with Async History
+
+### Out-of-the-box support for message queues
+* Including correlation
+* Native support for ActiveMQ and Kafka
+
+### Process Heatmaps
+* Show the process usage with visual heat indicators
+* Frequency and duration
 
 ## 6.6.0 (t.b.d)
 
