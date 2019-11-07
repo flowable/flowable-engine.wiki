@@ -44,7 +44,7 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * Added support to listen to signal events in a CMMN case model.
 
-## 6.5.0 (Planned for October, 2019)
+## 6.5.0 (Planned for November, 2019)
 
 ### Batch Service
 
