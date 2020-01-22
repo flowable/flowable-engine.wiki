@@ -44,11 +44,17 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 
 * Added support to listen to signal events in a CMMN case model.
 
-## 6.5.0 (Planned for November, 2019)
+## 6.5.0 (Released January 22, 2020)
 
 ### Batch Service
 
 * Can be used to drive a wide range of batch capabilities
+
+### Event Registry
+* Support to handle incoming and outgoing events, starting with BPMN and CMMN.
+* Including correlation
+* Support for tenant detection for multi tenant environments
+* Native support for JMS, Kafka and Rabbit MQ
 
 ### Enhanced version of process instance migration
 
@@ -63,13 +69,14 @@ Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why 
 * Pluggable data selection for purge
 * No loss of data when used in conjunction with Async History
 
-### Out-of-the-box support for message queues
-* Including correlation
-* Native support for ActiveMQ and Kafka
+### Logging Session
 
-### Process Heatmaps
-* Show the process usage with visual heat indicators
-* Frequency and duration
+* Full insight in process and case instance execution.
+
+## 6.5.1 (March 2020)
+
+* Event Registry improvements
+* Logging Session improvements
 
 ## 6.6.0 (t.b.d)
 
