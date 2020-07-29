@@ -14,12 +14,15 @@ You can help by giving us your input on the items: use cases, edge case, and of 
 
 Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why your ideas on priorities or features are right.  Talk to other community members through the forums - the more people that add their voices to what is good or cool to do, the better.  We want Flowable to be as widely used as possible. Take a look at our [Release History](https://github.com/flowable/flowable-engine/releases) to see the type of changes that have happened in the past.
 
-## 6.6.0 (t.b.d)
+## 6.6.0 (August 2020)
 
+* Parallel execution support in a single transaction using Java futures
+* External worker tasks
 * DMN DRD
-
-## 6.5.1 (March 2020)
-
+* Add multi instance aggregator pattern to improve handling multi instance collection values
+* Consolidate UI apps in one app including the Task, Modeler, Admin and IDM apps
+* Support pluggability of authentication / authorization of UI app with KeyCloak support as example
+* Support setting a job category and limiting a job execution on a Flowable Engine with categories
 * Event Registry improvements
 * Logging Session improvements
 
