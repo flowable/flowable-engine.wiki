@@ -14,13 +14,18 @@ You can help by giving us your input on the items: use cases, edge case, and of 
 
 Talk to us on the [Forums](http://forum.flowable.org/).  Help us understand why your ideas on priorities or features are right.  Talk to other community members through the forums - the more people that add their voices to what is good or cool to do, the better.  We want Flowable to be as widely used as possible. Take a look at our [Release History](https://github.com/flowable/flowable-engine/releases) to see the type of changes that have happened in the past.
 
-## 6.7.0 (t.b.d)
+## 6.7.1 (January 2022)
 
-* Add multi instance aggregator pattern to improve handling multi instance collection values
-* Logging Session improvements
 * Documentation improvements
 
-## 6.6.0 (October 2020)
+## 6.7.0 (Released August 30, 2021)
+
+* New global locking mechanism to improve the job execution on a cluster of Flowable engines
+* Add multi instance aggregator pattern to improve handling multi instance collection values
+* Add support for case reactivation
+* Add support for variable listeners in BPMN and CMMN
+
+## 6.6.0 (Released October 12, 2020)
 
 * Parallel execution support in a single transaction using Java futures
 * External worker tasks
