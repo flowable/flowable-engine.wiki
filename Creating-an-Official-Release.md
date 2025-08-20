@@ -2,7 +2,7 @@
 
 * Installed tools:
    * an up-to-date JDK 21
-   * gpg is installed, a signing key has been created and the `~/.m2/settings.xml` contains the (encoded) credentials for `oss.sonatype.org`. See https://central.sonatype.org/publish/publish-portal-maven/ for details.
+   * gpg is installed, a signing key has been created and the `~/.m2/settings.xml` contains the User Token for the Maven Central Publishing Portal https://central.sonatype.com/publishing. See https://central.sonatype.org/publish/publish-portal-maven/ for details. The 
 
 ## Steps before the release
 
