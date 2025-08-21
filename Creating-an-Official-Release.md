@@ -30,6 +30,8 @@ Use the following steps to create an official release:
     * Latest: Run the [Release Docker Images With Latest Workflow](https://github.com/flowable/flowable-engine/actions/workflows/docker-release-with-latest.yml) using the tag from the version
     * Older Patch release: Run the [Release Docker Images Workflow](https://github.com/flowable/flowable-engine/actions/workflows/docker-release.yml) using the tag from the version
 * Create a release on GitHub using the release notes and link it to the created tag
+* Write an announcement on the [Open Source Forum](https://forum.flowable.org/)
+* Post on social media
 * Celebrate! 🎉 
 
 And if something is wrong or missing or obsolete in this list, edit this page :).
