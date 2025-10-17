@@ -32,6 +32,7 @@ Use the following steps to create an official release:
 * Create a release on GitHub using the release notes and link it to the created tag
 * Write an announcement on the [Open Source Forum](https://forum.flowable.org/)
 * Post on social media
+* Update the [documentation](https://documentation.flowable.com/latest/admin/release-notes/latest) to point to the latest release
 * Celebrate! 🎉 
 
 And if something is wrong or missing or obsolete in this list, edit this page :).
